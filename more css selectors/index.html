@@ -8,16 +8,64 @@
         /* .box{
             background-color: red;
         } */
-        .box:first-child{
+        /* .box:first-child{
             background-color: red;
+        } */
+         /* .box:first-line{
+            color: maroon;
+          } */
+          /* .boxes *{
+            color: blue;
+            border: 3px solid maroon;
+            margin: 45px;
+          }  */
+
+          /* .box:nth-child(even){
+            background-color: red;
+          } */
+
+          /* .box:nth-last-child(1){
+            background-color: red;
+          } */
+/* 
+          .boxes::before{
+            content: "sidhu moose wala"
+          }
+          .boxes::after{
+            content: "legend"
+          } */
+
+          /* ::selection{
+            background-color:maroon;
+            color: aqua;
+          } */
+
+          /* .box::first-letter{
+            color: peru;
+            font-size: 30px;
+          } */
+/* 
+          input::placeholder{
+            color:maroon;
+          }
+           */
+
+        .boxes *{
+            color: blue;
+            border: 3px solid maroon;
+        }
+       [data-color="primary"]{
+            /* padding: 20px; */
+            padding-top: 34px;
         }
     </style>
 </head>
 <body>
     <div class="boxes">
+        <div class="box" data-color="primary">hey im dhruv</div>
+        <div class="box">hey this is dhruv</div>
         <div class="box">hey im dhruv</div>
-        <div class="box">hey im dhruv</div>
-        <div class="box">hey im dhruv</div>
+        <input type="text" name="dhruv" placeholder="enter your name">Name :  </input>
     </div>
 </body>
 </html>
