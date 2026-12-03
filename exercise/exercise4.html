@@ -1,31 +1,63 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Exercise 4</title>
     <style>
-        :root{
-            --seccolor
-        }
-        *{
-            padding: 0px;
-            margin: 0px;
+        /* :root {
+            --primary-color: maroon;
+            --secondary-color: lightblue;
+            --text-color: lightcyan;
+        } */
+
+        :root {
+            --primary-color: rgb(47, 162, 91);
+            --secondary-color: rgb(142, 226, 156);
+            --text-color: rgb(14, 15, 15);
         }
 
-        .content1{
-            border: 2px solid black;
-            width: 100vw;
-            height: 40vh;
+        * {
+            margin: 0;
+            padding: 0;
         }
 
+        body {
+            background-color: var(--secondary-color);
+        }
+
+        ul li {
+            list-style: none;
+            display: inline;
+            padding: 20px;
+            font-weight: bolder;
+        }
+
+        nav {
+            /* color: maroon; */
+            background-color: var(--primary-color);
+            padding: 20px 0px;
+        }
+
+        ul li a {
+            color: var(--text-color);
+            text-decoration: none;
+        }
     </style>
 </head>
-<body>
-    <!-- create a multicolor website which can change color using css variables -->
-     <div class="content1">
 
-     </div>
-    
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="/">Home</a></li>
+                <li><a href="/">Contact</a></li>
+                <li><a href="/">About</a></li>
+                <li><a href="/">Services</a></li>
+            </ul>
+        </nav>
+    </header>
 </body>
+
 </html>
