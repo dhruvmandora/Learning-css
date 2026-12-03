@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>exercise 5</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+        }
+        header{
+            background-color: rgb(176, 38, 61);
+            height: 10vh;
+            position: sticky;
+            top: 5px;
+        }
+        .container{
+            display: flex;
+            padding : 20px;
+            background-color: rgb(17, 137, 59);
+            justify-content: space-around;
+            align-items: center;
+        }
+        [data-color="pink"]{
+            background-color: pink;
+        }
+        [data-color="blue"]{
+            background-color: blue;
+        }
+        .box{
+            width: 200px;
+            height: 200px;
+        }
+        .welcome{
+            border: 3px solid black;
+            margin: 20px;
+            padding: 20px;
+            border-radius: 10px;
+            font-size: 50px;
+            text-align: center;
+        }
+        .logo{
+            bottom: 20px;
+            right: 20px;
+            position: fixed;
+            width: 60px;
+        }
+
+        .footer{
+            background-color: rgb(176, 38, 61);
+            height: 10vh;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav></nav>
+    </header>
+    <div class="container">
+        <div class="box" data-color="pink"></div>
+        <div class="box" data-color="blue"></div>
+    </div>
+    <div class="welcome">
+        <p>Welcome to our new website</p>
+    </div>
+    <img class="logo" src="https://cdn.textstudio.com/output/sample/normal/0/5/1/7/dhruv-logo-860-27150.png" alt="dhruv">
+    <div class="footer">
+    </div>
+</body>
+</html>
