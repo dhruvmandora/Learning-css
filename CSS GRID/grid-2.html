@@ -8,29 +8,43 @@
         .container{
             border: 2px solid maroon;
             display: grid;
-            grid-template-columns: [pahla] 100px [dusra] 120px [t];
-            grid-template-rows: 100px 100px 100px;
+            grid-template-areas: "nav nav nav"
+                                 "side article article"
+                                 "footer footer footer";
         }
         .item{
             border: 2px solid maroon;
             height: 30px;
-            width: 30px;
+            /* width: 30px; */
         }
         .item-1{
-        
+            grid-area: nav;
+            background-color: lightblue;
+        }
+        .item-2{
+            grid-area: side;
+            background-color: lightgreen;
+        }
+        .item-3{
+            grid-area: article;
+            background-color: aquamarine;
         }
         .item-4{
-           
+            grid-area: footer;  
+            background-color: lightcoral;       
+        }
+        .item-5{
+            grid-area: nav;
         }
     </style>
 </head>
 <body>
     <div class="container">
         <div class="item item-1">1</div>
-        <div class="item">2</div>
-        <div class="item">3</div>
+        <div class="item item-2">2</div>
+        <div class="item item-3">3</div>
         <div class="item item-4">4</div>
-        <div class="item">5</div>
+        <div class="item item-5">5</div>
     </div>
 </body>
 </html>
