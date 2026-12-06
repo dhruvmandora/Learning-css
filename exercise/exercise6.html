@@ -1,17 +1,86 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Exercise 5</title>
+    <title>Exercise 6</title>
+    <style>
+        * {
+            margin: 0px;
+            padding: 0px;
+        }
+
+        nav {
+            margin: 20px;
+            padding: 10px;
+            border: 2px solid black;
+            border-radius: 10px;
+            display: flex;
+            overflow:hidden;
+            /* text-align: center; */
+            /* justify-content: center; */
+        }
+
+        .logo {
+            /* display: flex; */
+
+
+        }
+
+        .logo-name {
+            /* display: flex; */
+            /* text-align: justify; */
+            margin: 10px 0px 0px 0px;
+            font-size: 31;
+        }
+        .box{
+            text-align: right;
+            display: flex;
+            /* margin: 20px; */
+            margin: 0px 0px 0px 30vw; 
+        }
+        a{
+            text-decoration: none;
+            color: black;
+        }
+        .product {
+            /* align */
+            margin: 23px;
+        }
+        .price{
+            margin: 23px;
+        }
+        .us{
+            margin: 23px;
+        }
+        .resource{
+            margin: 23px;
+        }
+        .align {
+            /* text-align: right */
+        }
+    </style>
 </head>
+
 <body>
     <!-- design following wegsite nav bar -->
-     <!-- https://www.ultraedit.com/downloads/ultraedit-download-thank-you/ -->
+    <!-- https://www.ultraedit.com/downloads/ultraedit-download-thank-you/ -->
+    <!-- product pricing resource about us -->
     <header>
         <nav>
-            
+            <img class="logo"
+                src="https://gdm-catalog-fmapi-prod.imgix.net/ProductLogo/7ec89b1d-fa54-4074-b9a0-4ecac354e82d.png?w=90&h=90&fit=max&dpr=3&auto=format&q=50"
+                alt="UltraEdit" width="55px">
+                <h1 class="logo-name">UltraEdit</h1>
+                <div class="box">
+                <h3 class="product align"><a href="/">Product</a></h3>
+                <h3 class="price align"><a href="/">Pricing</a></h3>
+                <h3 class="resource align"><a href="/">Resource</a></h3>
+                <h3 class="us align"><a href="/">About Us</a></h3>
+            </div>
         </nav>
     </header>
 </body>
+
 </html>
