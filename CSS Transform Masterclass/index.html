@@ -1,30 +1,43 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>CSS Transform Masterclass</title>
     <style>
-        .container{
+        .container {
             border: 2px solid black;
             height: 80vh;
-            width:100vw;
+            width: 100vw;
+            margin: 0px;
         }
-        .box{
+
+        .box {
             border: 2px solid maroon;
             height: 100px;
             width: 100px;
+            background-color: maroon;
             display: flex;
             justify-content: center;
             align-items: center;
-            /* transform: rotate(123deg); */
+            /* transform: rotate(4deg); */
             /* transform: rotate(0.25turn); */
+            /* transform: rotateX(23deg); */
+            /* transform: rotateY(9deg); */
+            /* transform: rotateZ(73deg); */
+            /* transform: scale(.2) */
+            /* transform: translate(23%) */
+            transform: skewX(12deg)
+            /* transform-origin: -50%-50%; */
         }
     </style>
 </head>
+
 <body>
     <div class="container">
         <div class="box">box</div>
     </div>
 </body>
+
 </html>
