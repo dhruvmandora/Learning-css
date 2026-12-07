@@ -1,11 +1,41 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>CSS Transition</title>
+    <style>
+        .container {
+            background-color: green;
+            height: 40vh;
+            width: 40vw;
+        }
+
+        .box {
+            background-color: maroon;
+            height: 4vh;
+            width: 5vw;
+            /* transition-property: transform;
+            transition-property: all; */
+            /* transition-property: background-color, transform;
+            transition-duration: 3s;
+            transition-timing-function: cubic-bezier(0.11, 0.96, 0,-0.58);
+            transition-delay: 1s; */
+            transition: all 3s ease 1s;
+        }
+
+        .translate {
+            transform: translateX(10vw) translateY(10vh) scale(2);
+            background-color: blue;
+        }
+    </style>
 </head>
+
 <body>
-    
+    <div class="container">
+        <div class="box translate"></div>
+    </div>
 </body>
+
 </html>
