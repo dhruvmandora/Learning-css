@@ -15,12 +15,20 @@ body {
     background-position: center center;
     background-repeat: no-repeat;
     background-size: max(1200px, 100vw);
-    height: 70vh;
+    height: 500px;
     position: relative;
 }
 
+/* .main .box {
+    
+    width: 100%;
+    opacity: 0.69;
+    position: absolute;
+    top: 0;
+    background-color: black;
+} */
 .main .box {
-    height: 70vh;
+    height: 500px;
     width: 100%;
     opacity: .74;
     background-color: black;
@@ -130,18 +138,26 @@ nav button {
     border: 1px solid rgba(174, 168, 168, 0.5);
 }
 
-
-
 .first {
     color: white;
     max-width: 70vw;
-    height: 70vh;
-    margin: auto;
+    /* height: 70vh; */
+    margin: 9px auto 17px auto;
     display: flex;
     align-items: center;
     justify-content: center;
     align-items: center;
 }
+
+/* .first {
+    display: flex;
+    justify-content: center;
+    max-width: 70vw;
+    margin: auto;
+    color: white;
+    justify-content: center;
+    align-items: center;
+} */
 
 .secimg {
     position: relative;
@@ -153,13 +169,6 @@ nav button {
     z-index: 10;
 }
 
-/* 
-.secimg video {
-    position: absolute;
-    top: 73px;
-    right: 65px;
-    width: 73%;
-} */
 .secimg video {
     position: absolute;
     top: 21%;
@@ -226,10 +235,13 @@ nav button {
 }
 
 footer {
+    display: flex;
+    flex-direction: column;
+    gap: 34px;
     color: white;
     width: 70vw;
-    margin: 34px auto;
-    gap: 34px;
+    margin: auto;
+    /* gap: 34px; */
 }
 
 .footer {
@@ -239,27 +251,73 @@ footer {
     /* margin: 35px; */
 }
 
-@media screen and (max-width:1300px) {
+footer .question {
+    padding: 34px 0px 0px 0px;
+}
+
+.footer .item {
+    display: flex;
+    gap: 12px;
+    flex-direction: column;
+    font-size: 5px;
+}
+
+.footer a {
+    font-size: 14px;
+    color: white;
+}
+
+.NetflixIndia{
+    padding: 0px 0px 40px 0px;
+}
+@media screen and (max-width:1100px) {
+    nav {
+        max-width: 90vw;
+    }
+
+    .faq h2 {
+        text-align: justify;
+        width: 74vw;
+        margin: 34px auto;
+        font-size: 18px;
+    }
+
+    .faqbox {
+        font-size: 18px;
+    }
+
+    .hero-button {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 20px;
+    }
 
     .footer {
         display: grid;
         grid-template-columns: 1fr 1fr;
         color: white;
+        gap: 35px;
+        /* margin: auto; */
     }
 
     .hero> :nth-child(1) {
         font-size: 32px;
     }
+
     .hero> :nth-child(2) {
         font-size: 18px;
     }
+
     .hero> :nth-child(3) {
         font-size: 18px;
     }
 
-    
+
     .first {
         flex-wrap: wrap;
+        flex-direction: column;
     }
 
     .first>div :nth-child(1) {
@@ -277,20 +335,10 @@ footer {
         z-index: 10;
     }
 
-}
-
-footer .question {
-    padding: 34px 0px;
-}
-
-.footer .item {
-    display: flex;
-    gap: 12px;
-    flex-direction: column;
-    font-size: 16px;
-}
-
-.footer a {
-    font-size: 14px;
-    color: white;
+    .footer .item {
+        font-size: 5px;
+        /* margin: auto; */
+        /* justify-content: center;
+        align-items: justify; */
+    }
 }
