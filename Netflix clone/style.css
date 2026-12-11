@@ -126,16 +126,16 @@ nav button {
     background-color: rgba(23, 23, 23, 0.2);
     border: 1px solid rgba(174, 168, 168, 0.5);
 }
-@media screen and (max-width:1300px){
-    body{
 
-    }
-    .first{
+@media screen and (max-width:1300px) {
+    /* body{
         flex-wrap: wrap;
-        /* height: 80vh; */
-        /* height: 100%; */
+    } */
+    .first {
+        flex-wrap: wrap;
     }
 }
+
 .first {
     color: white;
     max-width: 70vw;
@@ -232,7 +232,8 @@ nav button {
 footer {
     color: white;
     width: 70vw;
-    margin:34px auto;
+    margin: 34px auto;
+    gap: 34px;
 }
 
 .footer {
@@ -241,9 +242,18 @@ footer {
     /* margin: 35px; */
 }
 
-footer .question{
+@media screen and (max-width:1300px) {
+
+    .footer {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+footer .question {
     padding: 34px 0px;
 }
+
 .footer .item {
     display: flex;
     gap: 12px;
