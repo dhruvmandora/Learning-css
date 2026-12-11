@@ -65,16 +65,19 @@ nav button {
 .hero> :nth-child(1) {
     font-weight: bolder;
     font-size: 48px;
+    text-align: center;
 }
 
 .hero> :nth-child(2) {
     font-weight: 400;
     font-size: 24px;
+    text-align: center;
 }
 
 .hero> :nth-child(3) {
     font-weight: 400;
     font-size: 20px;
+    text-align: center;
 }
 
 .separation {
@@ -127,14 +130,7 @@ nav button {
     border: 1px solid rgba(174, 168, 168, 0.5);
 }
 
-@media screen and (max-width:1300px) {
-    /* body{
-        flex-wrap: wrap;
-    } */
-    .first {
-        flex-wrap: wrap;
-    }
-}
+
 
 .first {
     color: white;
@@ -239,6 +235,7 @@ footer {
 .footer {
     display: grid;
     grid-template-columns: 1fr 1fr 1fr 1fr;
+    color: white;
     /* margin: 35px; */
 }
 
@@ -247,7 +244,39 @@ footer {
     .footer {
         display: grid;
         grid-template-columns: 1fr 1fr;
+        color: white;
     }
+
+    .hero> :nth-child(1) {
+        font-size: 32px;
+    }
+    .hero> :nth-child(2) {
+        font-size: 18px;
+    }
+    .hero> :nth-child(3) {
+        font-size: 18px;
+    }
+
+    
+    .first {
+        flex-wrap: wrap;
+    }
+
+    .first>div :nth-child(1) {
+        font-size: 20px;
+        font-weight: bold;
+    }
+
+    .first>div :nth-child(2) {
+        font-size: 12px;
+    }
+
+    .secimg img {
+        width: 250px;
+        position: relative;
+        z-index: 10;
+    }
+
 }
 
 footer .question {
